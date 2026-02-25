@@ -1,0 +1,62 @@
+{
+  "cold": {
+    "id": "cold",
+    "image": "cold.jpg",
+    "current_medicines": ["Paracetamol", "Ibuprofen", "Nasal decongestant spray"],
+    "issues_by_overusing": ["Liver damage (Paracetamol)", "Gastrointestinal problems (Ibuprofen)", "Rebound congestion (Nasal decongestant spray)"],
+    "symptoms": ["Runny or stuffy nose", "Sore throat", "Cough", "Sneezing", "Mild headache", "Mild body aches"],
+    "treatments": ["Rest", "Hydration", "Over-the-counter cold medications", "Warm fluids (like tea or soup)"],
+    "ayurvedic_remedies": ["Tulsi (Holy Basil) tea", "Ginger tea with honey", "Turmeric milk", "Steam inhalation with eucalyptus oil"],
+    "fruits_and_diet": ["Citrus fruits (oranges, lemons)", "Berries (strawberries, blueberries)", "Garlic", "Yogurt", "Chicken soup"],
+    "lifestyle_changes": ["Get plenty of rest", "Stay hydrated", "Avoid smoking and secondhand smoke", "Wash hands frequently", "Use a humidifier to ease congestion"],
+    "when_to_see_a_doctor": ["Symptoms last more than 10 days", "High fever (above 101.3°F or 38.5°C)", "Severe headache", "Difficulty breathing", "Chest pain", "Persistent vomiting"]
+  },
+  "body_pains": {
+    "id": "body_pains",
+    "image": "bodypains.jpg",
+    "current_medicines": ["Diclofenac gel", "Naproxen", "Muscle relaxants"],
+    "issues_by_overusing": ["Drowsiness (Relaxants)", "Skin irritation (topicals)", "Increased cardiovascular risk"],
+    "symptoms": ["Muscle stiffness", "Aching joints", "Reduced range of motion", "Fatigue", "Tenderness"],
+    "treatments": ["Epsom salt bath", "Hot/Cold therapy", "Gentle stretching", "Adequate protein intake"],
+    "ayurvedic_remedies": ["Mahanarayan oil massage", "Ashwagandha powder", "Turmeric & Ginger paste", "Warm sesame oil rub"],
+    "fruits_and_diet": ["Cherries (Anti-inflammatory)", "Fatty fish (Omega-3)", "Spinach", "Turmeric Latte (Golden Milk)"],
+    "lifestyle_changes": ["Regular low-impact exercise", "Ergonomic furniture", "Yoga", "Weight management to reduce joint stress"],
+    "when_to_see_a_doctor": ["Severe swelling or redness", "Inability to walk", "Pain that wakes you up at night", "Numbness or tingling"]
+  },
+  "headache": {
+    "id": "headache",
+    "image": "headache.jpg",
+    "current_medicines": ["Ibuprofen", "Excedrin (Acetaminophen + Caffeine)", "Sumatriptan (for Migraines)"],
+    "issues_by_overusing": ["Medication Overuse Headache (Rebound)", "Kidney strain", "Gastritis"],
+    "symptoms": ["Throbbing pain", "Pressure behind eyes", "Sensitivity to light/sound", "Scalp tenderness", "Nausea"],
+    "treatments": ["Cold compress on forehead", "Darkroom rest", "Scalp massage", "Magnesium supplements"],
+    "ayurvedic_remedies": ["Peppermint oil application on temples", "Brahmi oil massage", "Soaked Almonds", "Pranayama (Deep breathing)"],
+    "fruits_and_diet": ["Bananas (Magnesium)", "Cucumber (Hydration)", "Dark chocolate (in moderation)", "Avoid aged cheese/processed meats"],
+    "lifestyle_changes": ["Maintain consistent sleep cycle", "Reduce screen time", "Stay hydrated", "Postural correction at desks"],
+    "when_to_see_a_doctor": ["Sudden 'Thunderclap' headache", "Vision loss", "Speech slurring", "Headache after a head injury"]
+  },
+  "fever": {
+    "id": "fever",
+    "image": "fever.jpg",
+    "current_medicines": ["Acetaminophen", "Aspirin (Adults only)", "Naproxen"],
+    "issues_by_overusing": ["Liver toxicity (Acetaminophen)", "Stomach ulcers", "Reye’s Syndrome (in children using Aspirin)"],
+    "symptoms": ["High body temperature", "Shivering/Chills", "Sweating", "Loss of appetite", "Dehydration", "Weakness"],
+    "treatments": ["Lukewarm sponge bath", "Light clothing", "Increased fluid intake", "Rest in a cool room"],
+    "ayurvedic_remedies": ["Giloy juice/decoction", "Sudarshan Ghanvati", "Coriander and Fennel tea", "Holy Basil (Tulsi) leaves"],
+    "fruits_and_diet": ["Coconut water", "Watermelon", "Broth", "Boiled vegetables", "Papaya (especially if platelets are a concern)"],
+    "lifestyle_changes": ["Monitor temperature every 4 hours", "Avoid heavy physical exertion", "Maintain cross-ventilation in the room"],
+    "when_to_see_a_doctor": ["Temperature above 103°F (39.4°C)", "Seizures", "Stiff neck", "Confusion", "Rash appearing with fever"]
+  },
+  "cough": {
+    "id": "cough",
+    "image": "cough.png",
+    "current_medicines": ["Dextromethorphan (Suppressant)", "Guaifenesin (Expectorant)", "Bromhexine"],
+    "issues_by_overusing": ["Dizziness", "Drowsiness", "Nausea", "Dependence (on certain syrups)"],
+    "symptoms": ["Tickle in the throat", "Chest tightness", "Mucus production", "Wheezing", "Sore ribs from coughing"],
+    "treatments": ["Honey (natural suppressant)", "Steam inhalation", "Saltwater gargle", "Staying upright while sleeping"],
+    "ayurvedic_remedies": ["Mulethi (Licorice root) chewing", "Ginger & Black pepper mix", "Honey with Sitopaladi Churna", "Kanthari (Herbal lozenges)"],
+    "fruits_and_diet": ["Pineapple (contains Bromelain)", "Warm soups", "Ginger-infused water", "Avoid chilled dairy and oily foods"],
+    "lifestyle_changes": ["Quit smoking", "Use a scarf in cold weather", "Avoid allergens/dust", "Keep the indoor air humid"],
+    "when_to_see_a_doctor": ["Coughing up blood", "Shortness of breath", "Cough lasting > 3 weeks", "Whooping sound while breathing"]
+  }
+}

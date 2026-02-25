@@ -1,0 +1,81 @@
+App
+│
+├── components
+│ ├── Navbar
+│ ├── Hero
+│ ├── ProblemSection
+│ ├── SolutionSection
+│ ├── ResearchBasis
+│ ├── HowItWorks
+│ ├── Disclaimer
+│ └── Footer
+│-- pages
+│---|-Dashboard.jsx
+|   |-LandingPage.jsx
+├── Dashboard
+│ ├── WelcomeBanner
+│ ├── SymptomGrid
+│ ├── SymptomCard
+│ ├── SearchBar
+│ └── EducationalCards
+│
+└── SymptomDetail
+├── SymptomOverview
+├── SymptomsList
+├── ModernMedicineSection
+├── OveruseRiskSection
+├── AyurvedicRemedySection
+├── DietSection
+├── LifestyleSection
+├── DinacharyaSection
+├── DoctorConsultSection
+└── DisclaimerFooter
+
+
+
+
+src/
+│
+├── components/
+│   │
+│   ├── layout/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   └── Disclaimer.jsx
+│   │
+│   ├── landing/
+│   │   ├── Hero.jsx
+│   │   ├── ProblemSection.jsx
+│   │   ├── SolutionSection.jsx
+│   │   ├── ResearchBasis.jsx
+│   │   └── HowItWorks.jsx
+│   │
+│   ├── dashboard/
+│   │   ├── WelcomeBanner.jsx
+│   │   ├── SymptomGrid.jsx
+│   │   ├── SymptomCard.jsx
+│   │   ├── SearchBar.jsx
+│   │   └── EducationalCards.jsx
+│   │
+│   └── symptom/
+│       ├── SymptomOverview.jsx
+│       ├── SymptomsList.jsx
+│       ├── ModernMedicineSection.jsx
+│       ├── OveruseRiskSection.jsx
+│       ├── AyurvedicRemedySection.jsx
+│       ├── DietSection.jsx
+│       ├── LifestyleSection.jsx
+│       ├── DinacharyaSection.jsx
+│       ├── DoctorConsultSection.jsx
+│       └── DisclaimerFooter.jsx
+│
+├── pages/
+│   ├── LandingPage.jsx
+│   ├── Dashboard.jsx
+│   └── SymptomDetail.jsx
+│
+├── data/
+│   └── data.json
+│
+├── App.jsx
+└── main.jsx
